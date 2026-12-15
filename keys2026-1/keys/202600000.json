@@ -1,9 +1,9 @@
 {
-  "ciphertext": "JfpI1mC1HiTP4k/cYS/LE3eQpSZv26ruu64SjfyvUs1wZF4WYb3w1qSTFaCQVVPqIDCCH5SJsLeUowW6b2xX70HEEzB/AW9cLFHq0ujSbJNYtqIjK6TVXj/QSROgTB35QGg3jJbjNXiwF4HNb09GuicC2mCP2Bpr/EfU3e9ID/fVL4iu0/YB1ZB9AJBDgh1P4uJ+UpPScVl/Bykurp5l9+S/QK+le+RXvnqyceM97j/3dpLFbHOhrfyOVlDaiF9nN5OY6zbgx4QbWA==",
+  "ciphertext": "wrAE0knML6iySj8qX1gG2dKbQ5SuYrjbDcJ42EOeeawOOMI7UauMrPcyyzFVQMywXMb6s88mUWryFxQdxVE5qFnGA9l1YUNY3sGXylVO17trkIUfGS36faC3xT93DVJU6a7ZhYc050pow1HIuKKT2YrGOgKKMw2s4BG3BAJdRyNOshMKOUg5AfF7fhLubdwz3b6AH8ODmck4jauMIFO9/rVWG05cjPaahZIwmJrmllPMqjcXMkw+1sduVCdEY0FfZoY135Sm3CspGEbmb+aiztO9weBiO/LytFrXOM13hTPpkE2jtO8qYedcoEMr7VQ=",
   "iterations": 200000,
-  "iv": "PJJYmWEN9VLAkpcW",
+  "iv": "1IYC2yPVa/8XF3S5",
   "kdf": "PBKDF2-SHA256",
-  "salt": "FKnSePxes1RqsDLDkjAjPg==",
+  "salt": "uHuTEDWWoYtRy8RrJeg75Q==",
   "schema_version": 1,
   "student_id": "202600000"
 }
