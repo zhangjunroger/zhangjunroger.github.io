@@ -1,0 +1,9 @@
+{
+  "ciphertext": "dKuLdh235KfhYenmduEoZm3CRYsQgbcQ8mgd4F0r/VcNpScIQ4ozS8uSQfxaa9MTySj4kxcPTNGsiwDSpVwgS2daQoXOHJp5jAEVmGJsW2lC/dvWbHPkawwcv+Jj56gRnMOmp4pEkIJ4pZiRsCz5UAVLbh3vk2izA7Pwr7U4194dR8I2558mFf7GP04BAu1WxsYbUWNRwrHZP4yvVbn2pQKhyWVF9Mp+Lr++gaZ6ULsqPUW4zr65+3uj4NDhxeu6j23JSpzRdOfJtzb8MfAInU7yJXSYzBu08fj2U58RZEocLwZi/Kgmw80Cd5FeJw==",
+  "iterations": 200000,
+  "iv": "VR7gaml/aTyR7OyZ",
+  "kdf": "PBKDF2-SHA256",
+  "salt": "u3X6FhZlCiggF0jkLNyIPA==",
+  "schema_version": 1,
+  "student_id": "202600166"
+}
