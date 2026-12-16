@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>比赛密钥下载</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+         background:#f5f6f8; margin:0; display:grid; place-items:center; min-height:100vh; }
+  main { background:#fff; padding:32px; border-radius:12px; width:min(440px,90vw);
+         box-shadow:0 8px 30px rgba(0,0,0,.08); }
+  h1 { font-size:20px; margin:0 0 12px; }
+  .warn { color:#8a5a00; background:#fff7e0; padding:10px 12px; border-radius:8px; font-size:13px; line-height:1.6; }
+  label { display:block; margin:14px 0 6px; font-size:14px; }
+  input, select { width:100%; box-sizing:border-box; padding:10px 12px; font-size:15px;
+          border:1px solid #ccd2da; border-radius:8px; background:#fff; }
+  button { width:100%; margin-top:16px; padding:11px; font-size:15px; border:0;
+           border-radius:8px; background:#1a73e8; color:#fff; cursor:pointer; }
+  button:hover { background:#1765cc; }
+  #msg { min-height:20px; font-size:14px; margin-top:12px; }
+  #msg.err { color:#c5221f; } #msg.ok { color:#188038; }
+</style>
+</head>
+<body>
+<main>
+  <h1>比赛密钥下载</h1>
+  <p class="warn">选择课程后填写本人姓名和学号。密钥与文件内 upload_token 仅限本人使用，请勿转发。</p>
+  <label for="course">课程</label>
+  <select id="course"></select>
+  <label for="name">姓名</label>
+  <input id="name" autocomplete="off" placeholder="请输入姓名">
+  <label for="sid">学号</label>
+  <input id="sid" autocomplete="off" placeholder="请输入学号">
+  <button id="btn" type="button">验证并下载密钥文件</button>
+  <p id="msg"></p>
+</main>
+<script>
+(function () {
+  var COURSES = [{"course_id": "2026-1", "label": "2026-1 课程"}, {"course_id": "2026-2", "label": "2026-2 课程"}];
+  var courseSelect = document.getElementById('course');
+  var nameInput = document.getElementById('name');
+  var sidInput = document.getElementById('sid');
+  var btn = document.getElementById('btn');
+  var msg = document.getElementById('msg');
+  COURSES.forEach(function (c) {
+    var option = document.createElement('option');
+    option.value = c.course_id;
+    option.textContent = c.label;
+    courseSelect.appendChild(option);
+  });
+
+  function setMsg(text, kind) { msg.textContent = text; msg.className = kind || ''; }
+  function b64ToBytes(b64) {
+    var bin = atob(b64), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  async function download() {
+    var course = courseSelect.value;
+    var name = nameInput.value.trim();
+    var sid = sidInput.value.trim();
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(sid)) { setMsg('学号格式不正确', 'err'); return; }
+    if (!name) { setMsg('请输入姓名', 'err'); return; }
+    if (!window.crypto || !window.crypto.subtle) { setMsg('请通过 HTTPS 访问本页面', 'err'); return; }
+    setMsg('正在验证...', '');
+    try {
+      var resp = await fetch(course + '/keys/' + encodeURIComponent(sid) + '.json', { cache: 'no-store' });
+      if (!resp.ok) throw new Error('not found');
+      var p = await resp.json();
+      var baseKey = await crypto.subtle.importKey('raw', new TextEncoder().encode(name + '|' + sid), 'PBKDF2', false, ['deriveKey']);
+      var aesKey = await crypto.subtle.deriveKey({ name:'PBKDF2', salt:b64ToBytes(p.salt), iterations:p.iterations, hash:'SHA-256' }, baseKey, { name:'AES-GCM', length:256 }, false, ['decrypt']);
+      var plain = await crypto.subtle.decrypt({ name:'AES-GCM', iv:b64ToBytes(p.iv) }, aesKey, b64ToBytes(p.ciphertext));
+      var text = new TextDecoder().decode(plain);
+      var blob = new Blob([text], { type:'application/json' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = sid + '.json';
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      setMsg('验证通过，已开始下载', 'ok');
+    } catch (error) {
+      setMsg('姓名或学号不正确，或该课程没有此学号', 'err');
+    }
+  }
+  btn.addEventListener('click', download);
+})();
+</script>
+</body>
+</html>
