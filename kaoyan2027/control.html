@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027考研自动控制原理易错题详版</title>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; padding: 0; background: #eef2f7; -webkit-font-smoothing: antialiased; }
+  .topbar { position: sticky; top: 0; z-index: 999; background: #123a5f; border-bottom: 2px solid #c9a227; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  .topbar-inner { max-width: 677px; margin: 0 auto; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; box-sizing: border-box; }
+  .nav-link { display: inline-block; padding: 6px 10px; color: #f4f8fc; font-size: 13px; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .nav-link:hover { background: rgba(255,255,255,0.12); }
+  .copy-btn { padding: 7px 14px; border: 0; border-radius: 6px; background: #c9a227; color: #123a5f; font-size: 13px; font-weight: 700; cursor: pointer; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .copy-btn:hover { background: #d8b23a; }
+  .copy-btn.done { background: #4ade80; color: #052e16; }
+  @media (max-width: 360px) { .topbar-inner { padding: 7px 8px; } .nav-link { padding: 5px 8px; font-size: 12px; } .copy-btn { padding: 6px 10px; font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="nav-link" href="index.html">← 返回目录</a>
+    <button id="copyBtn" class="copy-btn" onclick="copyArticle()">复制本篇到公众号</button>
+  </div>
+</div>
+<section id="article" style="max-width:677px;margin:0 auto;padding:0 0 28px;background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.8;color:#2b3440;letter-spacing:0.3px;box-sizing:border-box;">
+<section style="padding:30px 22px 26px;background:#0f4c46;border-top:6px solid #c9a227;">
+    <p style="margin:0 0 12px;font-size:12px;line-height:1.5;color:#f1d58a;letter-spacing:3px;font-weight:700;">2027 考研 · 详版</p>
+    <p style="margin:0;font-size:27px;line-height:1.4;color:#ffffff;font-weight:700;letter-spacing:1px;">自动控制原理 · 易错题详版</p>
+    <p style="margin:10px 0 0;font-size:14px;line-height:1.7;color:#d9e6f2;">数学模型 · 时域 · 根轨迹 · 频域 · 校正 · 离散 · 非线性 · 状态空间</p>
+    <section style="margin:20px 0 0;padding:12px 14px;background:rgba(255,255,255,0.10);border-left:4px solid #c9a227;border-radius:4px;">
+      <p style="margin:0;font-size:13px;line-height:1.7;color:#f4f8fc;"><strong style="color:#f1d58a;">本篇包含：</strong>37 个高频易错点与例题 + 公式 + 典型反例</p>
+    </section>
+  </section>
+<section style="margin:34px 0 18px;padding:0 0 10px;border-bottom:2px solid #0f766e;">
+      <p style="margin:0;font-size:12px;color:#b8860b;letter-spacing:2px;font-weight:700;">PART 03</p>
+      <p style="margin:4px 0 0;font-size:22px;line-height:1.4;color:#0f766e;font-weight:700;">自动控制原理 · 易错题详版</p>
+      <p style="margin:6px 0 0;font-size:13px;line-height:1.6;color:#6b7280;">数学模型 / 时域 / 根轨迹 / 频域 / 校正 / 离散 / 非线性 / 状态空间</p>
+    </section><p style="margin:22px 0 10px;font-size:17px;font-weight:700;color:#123a5f;"><span style="color:#0f766e;">▎</span>自动控制原理 · 高频易错点</p><section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">01｜数学模型：传递函数的三个关键词</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>忽略“线性定常”“零初始条件”；把非线性系统直接写传递函数；传递函数只反映输出与输入关系，不代表内部状态。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>传递函数：线性定常系统在零初始条件下，输出与输入拉氏变换之比。它只适用于线性定常系统；同一系统不同输入输出之间的传递函数不同；传递函数不反映内部初始状态。非线性微分方程先在工作点附近泰勒展开线性化。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>典型环节：比例 K、积分 1/s、微分 s、惯性 1/(Ts+1)、振荡 1/(s²/ω<sub>n</sub>²+2ζs/ω<sub>n</sub>+1)、一阶微分 Ts+1、二阶微分。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">02｜结构图与梅森公式：回路符号、接触关系</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>漏前向通路；漏互不接触回路；负反馈回路增益符号写错；Δ<sub>k</sub> 忘记去掉接触回路。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>梅森公式：Φ(s)=ΣP<sub>k</sub>Δ<sub>k</sub>/Δ；Δ=1−ΣL<sub>a</sub>+ΣL<sub>a</sub>L<sub>b</sub>−…；负反馈回路增益带负号；互不接触回路才能相乘；Δ<sub>k</sub> 是去掉与第 k 条前向通路接触的回路后的特征式。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>结构图等效：串联相乘、并联相加、负反馈 G/(1+GH)、正反馈 G/(1−GH)；比较点移动、引出点移动要注意乘/除相应传递函数。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">03｜一阶系统：时间常数与调节时间</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把时间常数 T 当作调节时间；一阶系统有超调；T 越大响应越快。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>一阶系统 Φ(s)=1/(Ts+1)，单位阶跃响应 c(t)=1−e<sup>−t/T</sup>；T 越小响应越快；调节时间 t<sub>s</sub>≈3T（5% 误差带）、4T（2% 误差带）；一阶系统无超调。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：T=0.5 s，则 t<sub>s</sub>≈1.5 s（5%）；阶跃响应在 t=T 时达到终值的 63.2%。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">04｜二阶系统：阻尼比决定形态</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>ζ≥1 仍套超调公式；把 ω<sub>n</sub> 当阻尼振荡频率；调节时间公式记错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>标准二阶系统 Φ(s)=ω<sub>n</sub>²/(s²+2ζω<sub>n</sub>s+ω<sub>n</sub>²)。ζ=0 无阻尼；0&lt;ζ&lt;1 欠阻尼；ζ=1 临界阻尼；ζ>1 过阻尼。欠阻尼：σ%=e<sup>−πζ/√(1−ζ²)</sup>×100%，t<sub>p</sub>=π/ω<sub>d</sub>，ω<sub>d</sub>=ω<sub>n</sub>√(1−ζ²)；t<sub>s</sub>≈3.5/(ζω<sub>n</sub>)（5%）、4.4/(ζω<sub>n</sub>)（2%）。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：ζ=0.5 时 σ%=e<sup>−π/√3</sup>≈16.3%；ζ 越大超调越小、响应越慢；最佳阻尼比常取 ζ≈0.707。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">05｜稳定性与劳斯判据：特殊行别慌</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>系数缺项或有负数仍判稳；全零行直接判不稳定；首列为 0 不会处理；忘记劳斯表只适用于线性定常系统。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>必要条件：特征方程系数全为正且不缺项；充要条件：劳斯表第一列全为正，符号变化次数等于右半平面根数。首列为 0 用 ε（趋于 0<sup>+</sup>）替代；全零行用上一行构造辅助方程，求导后系数替代，辅助方程根关于原点对称，可能有纯虚根。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>全零行不能直接下结论：若辅助方程有纯虚根，系统临界稳定；若有右半平面根，则不稳定。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">06｜稳态误差：先判稳、看型别、区分输入</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>系统不稳定仍用终值定理；非单位反馈直接套表；扰动误差漏掉；把开环增益 K 与根轨迹增益 K* 混。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>e<sub>ss</sub>=lim<sub>s→0</sub>sE(s)，前提是 sE(s) 极点都在左半平面。型别按开环传递函数积分环节个数 ν 划分。单位负反馈、输入 1、t、t²/2 时：0 型：1/(1+K<sub>p</sub>)、∞、∞；I 型：0、1/K<sub>v</sub>、∞；II 型：0、0、1/K<sub>a</sub>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：G(s)=K/[s(s+1)(s+2)]，K<sub>v</sub>=K/2，单位斜坡误差 e<sub>ss</sub>=2/K。扰动误差：先求扰动到误差的传递函数，再用终值定理。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">07｜根轨迹：先看 180° 还是 0°</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把 K* 当开环增益；实轴奇偶判断错；渐近线角度用错公式；分离点不检验是否在根轨迹上。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>180° 根轨迹（负反馈 K>0）：n 条分支起于开环极点，止于开环零点或无穷；实轴上某段右侧实数零极点总数为奇数时该段在根轨迹上；渐近线 n−m 条，σ<sub>a</sub>=(Σp<sub>i</sub>−Σz<sub>j</sub>)/(n−m)，φ<sub>a</sub>=(2k+1)π/(n−m)；分离点 Σ1/(d−p<sub>i</sub>)=Σ1/(d−z<sub>j</sub>)；虚轴交点令 s=jω 代入特征方程，或劳斯表。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>K=K*·∏|z<sub>j</sub>|/∏|p<sub>i</sub>|（s 因子不参与乘积）；正反馈用 0° 根轨迹，φ<sub>a</sub>=2kπ/(n−m)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">08｜根轨迹特殊点：出射角、分离点、虚轴交点</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>出射角公式符号错；分离点只求导不检验；虚轴交点把 ω 解错；参数根轨迹不会变换。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>出射角由相角条件：θ<sub>d</sub>=180°+Σ∠(p−z<sub>i</sub>)−Σ∠(p−p<sub>j</sub>)（j≠p）；分离点满足 Σ1/(d−p)=Σ1/(d−z)，求出后要检验是否在根轨迹上；虚轴交点可用 s=jω 或劳斯表全零行。参数根轨迹：把特征方程整理成 1+K·G<sub>1</sub>(s)=0 的形式，再按常规根轨迹绘制。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>注意：根轨迹增益 K* 变化时，闭环特征根随 K* 变化的轨迹；开环增益 K 变化时需先换算。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">09｜频率特性与 Bode 图：斜率、穿越、最小相位</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把 ω 与 f 混；对数幅频渐近线斜率写错；最小相位系统与非最小相位系统判据混。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>频率特性 G(jω)=|G(jω)|∠G(jω)；Bode 图：幅频 20lg|G|（dB），纵轴线性、横轴按 lgω；典型环节斜率：积分 −20 dB/dec，惯性 −20 dB/dec（高频），二阶振荡高频 −40 dB/dec。最小相位系统：所有零极点都在左半平面（或虚轴），幅频与相频一一对应。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>剪切频率 ω<sub>c</sub>：|G(jω<sub>c</sub>)|=1（0 dB）；相位穿越频率 ω<sub>g</sub>：∠G(jω<sub>g</sub>)=−180°。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">10｜奈奎斯特判据：P、N、Z 的方向</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把 P 写成闭环极点；N 的顺/逆时针符号搞反；曲线过 (−1,j0) 硬套；补虚轴/半次穿越不会处理。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>画开环 G(jω)H(jω) 的奈氏曲线；Z=P−N，P 为开环右半平面极点数，N 为曲线绕 (−1,j0) 的逆时针净包围圈数（顺时针为负）；闭环稳定 ⇔ Z=0。曲线过 (−1,j0) 为临界情况；只数负实轴 (−∞,−1) 段穿越，起于/止于该段按半次处理。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>记忆：P 是开环右极点，Z 是闭环右极点；N 逆时针为正；稳定时 Z=0。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">11｜稳定裕度：γ 与 K<sub>g</sub> 对应不同频率</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把 γ 写成 180°−φ；K<sub>g</sub> 的 dB 正负号写反；把 ω<sub>c</sub> 与 ω<sub>g</sub> 混；多穿越系统只看裕度。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>ω<sub>c</sub>：|G(jω<sub>c</sub>)H(jω<sub>c</sub>)|=1，γ=180°+φ(ω<sub>c</sub>)；ω<sub>g</sub>：φ(ω<sub>g</sub>)=−180°，K<sub>g</sub>=1/|G(jω<sub>g</sub>)H(jω<sub>g</sub>)|，dB 值=20lgK<sub>g</sub>=−20lg|G(jω<sub>g</sub>)H(jω<sub>g</sub>)|。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>最小相位系统常规单穿越：γ>0 且 K<sub>g</sub>>0 dB 判稳；多穿越或条件稳定系统以奈氏判据为准。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">12｜闭环频域指标：Mr、ω<sub>r</sub>、带宽</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把开环指标与闭环指标混；Mr 公式只适用欠阻尼；带宽越大抗噪越好。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>闭环幅频特性 |Φ(jω)|；谐振峰值 M<sub>r</sub>=1/(2ζ√(1−ζ²))（0&lt;ζ&lt;0.707）；谐振频率 ω<sub>r</sub>=ω<sub>n</sub>√(1−2ζ²)；带宽 ω<sub>b</sub> 是 |Φ(jω)| 降到 0.707 时的频率。M<sub>r</sub> 反映相对稳定性，ω<sub>b</sub> 反映响应速度；带宽越大响应越快，但抗高频噪声能力越差。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>二阶系统时域指标与频域指标可互相换算；ζ 增大，M<sub>r</sub> 减小，超调减小。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">13｜串联校正：超前、滞后、滞后-超前</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>超前/滞后作用记反；认为超前一定更好；忽略高频噪声和带宽。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>超前校正：提高相角裕度、加快响应、增大带宽，但高频增益增大、抗噪变差；滞后校正：利用高频衰减提高低频增益与稳态精度，但带宽降低、响应变慢；滞后-超前校正兼顾两者。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>设计步骤：先看稳态误差定增益；再看相角裕度/带宽；选择校正网络参数；校验指标。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">14｜PID：三个作用与代价</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>认为积分只会改善精度；微分可以单独使用；P 能消除 0 型系统阶跃误差。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>P：提高响应速度、减小稳态误差，但不能消除 0 型系统的阶跃误差，且可能增大超调；I：提高型别，对相应输入消除稳态误差，但引入 −90° 相位滞后、降低稳定裕度，注意积分饱和；D：提供超前相位、增加阻尼、抑制超调，但放大高频噪声，不能单独使用。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>PID：G<sub>c</sub>(s)=K<sub>p</sub>+K<sub>i</sub>/s+K<sub>d</sub>s；实际微分常加低通滤波。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">15｜离散系统：采样、Z 变换、ZOH</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>采样定理写成 f<sub>s</sub>≥f<sub>max</sub>；离散系统用 s 域判稳；Z 变换初值/终值定理条件漏；零阶保持器公式错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>采样定理：f<sub>s</sub>≥2f<sub>max</sub>，否则混叠；零阶保持器 G<sub>h</sub>(s)=(1−e<sup>−Ts</sup>)/s；Z 变换：Z[1]=z/(z−1)，Z[a<sup>k</sup>]=z/(z−a)，Z[k]=z/(z−1)²；脉冲传递函数按采样开关位置求。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>离散系统稳定 ⇔ 闭环特征根都在单位圆内；终值定理：lim<sub>k→∞</sub>c(k)=lim<sub>z→1</sub>(z−1)C(z)，需稳定性条件。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">16｜离散系统稳定性与稳态误差</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>只用双线性变换不检验；型别按 s=0 极点；稳定性判据用错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>稳定性：Jury 判据或双线性变换 w=(z−1)/(z+1) 将单位圆映射到 w 左半平面，再用劳斯判据。稳态误差：型别按开环脉冲传递函数中 z=1 的极点个数；终值定理求 e<sub>ss</sub>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>双线性变换：z=(1+w)/(1−w)；注意变换后特征方程整理成 w 的多项式再列劳斯表。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">17｜非线性：描述函数法与极限环</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把描述函数法用于任意非线性；忘记基波近似条件；交点与极限环关系不清。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>描述函数法：非线性环节在正弦输入下取输出基波，得到 N(A)；自振条件 G(jω)=−1/N(A)。在复平面画 G(jω) 与 −1/N(A)，交点对应极限环；再用小扰动判断稳定性。适用条件：非线性环节奇对称、线性部分低通滤波性能较好。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>描述函数 N(A) 是振幅 A 的函数；极限环的振幅由交点处 N(A) 决定，频率由 G(jω) 的 ω 决定。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">18｜相平面与李雅普诺夫：非线性稳定性</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>相平面奇点类型记混；极限环判断错；李雅普诺夫条件写反。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>相平面：奇点类型有节点、焦点、鞍点、中心；极限环是相平面上的孤立闭轨。李雅普诺夫：V(x) 正定，V̇(x) 负定 ⇒ 渐近稳定；V̇ 半负定 ⇒ 稳定（需进一步条件）；V 不定 ⇒ 不能判定。线性系统：A<sup>T</sup>P+PA=−Q，若 P>0、Q>0 有解，则渐近稳定。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>易错：V 函数不唯一；V̇ 沿系统轨线求导，不是偏导；非线性系统不能只看线性化特征值（临界情形需高阶分析）。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">19｜状态空间：从方程到传递函数</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>状态方程写错；传递函数公式漏 D；状态变量选取不唯一；线性变换后矩阵关系写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>状态方程：ẋ=Ax+Bu，y=Cx+Du；传递函数 G(s)=C(sI−A)<sup>−1</sup>B+D。状态变量选取不唯一，但同一系统的传递函数不变；线性变换 x=Pz 后 A→P<sup>−1</sup>AP，B→P<sup>−1</sup>B，C→CP。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>可控标准型：A 的最后一行由特征多项式系数构成，B=[0,…,0,1]<sup>T</sup>；能观标准型与可控标准型对偶。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">20｜能控性与能观性：矩阵维度和判据</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>能控矩阵、能观矩阵写反；MIMO 忘记满秩/满列秩；PBH 判据不会用；传递函数零极点相消与能控能观关系不清。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>能控性矩阵 Q<sub>c</sub>=[B AB … A<sup>n−1</sup>B] 满秩（SISO 为 n×n）；能观性矩阵 Q<sub>o</sub>=[C; CA; …; CA<sup>n−1</sup>] 满列秩。PBH 判据：能控 ⇔ 对所有特征值 λ，rank[λI−A, B]=n；能观 ⇔ rank[[λI−A; C]]=n。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>传递函数出现零极点相消，说明系统不完全能控或不能观；最小实现要求既能控又能观。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">21｜状态反馈与极点配置</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>极点配置条件写成能观；A−BK 与 A−LC 混；把状态反馈与输出反馈混淆。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>状态反馈 u=−Kx+v：闭环矩阵 A−BK，特征多项式 |sI−(A−BK)|；若系统完全能控，则极点可任意配置；状态反馈不改变传递函数的零点（除相消外），但改变极点。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：单输入系统能控，给定期望极点 s<sub>1</sub>,…,s<sub>n</sub>，可设 K=[k<sub>1</sub>,…,k<sub>n</sub>]，比较特征多项式系数求 K。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">22｜状态观测器与分离定理</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>观测器矩阵写成 A−BK；观测器极点配置条件写成能控；忽略观测误差收敛。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>全维观测器：x̂̇=A x̂+Bu+L(y−C x̂)；误差 e=x−x̂ 满足 ė=(A−LC)e；若系统完全能观，观测器极点可任意配置；设计时通常使观测器比状态反馈快 2—5 倍。分离定理：状态反馈与观测器可分别设计，组合后闭环极点由 A−BK 与 A−LC 的极点共同组成。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>注意：观测器方程中的 y−C x̂ 是输出估计误差；若 D≠0，需扣除 D u 项。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">23｜李雅普诺夫方程与稳定性分析</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>李雅普诺夫方程写错；Q 不定仍判稳；非线性系统只做线性化。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>线性定常系统 ẋ=Ax 渐近稳定 ⇔ 对任意 Q>0，李雅普诺夫方程 A<sup>T</sup>P+PA=−Q 有唯一正定解 P。非线性系统：V 正定、V̇ 负定 ⇒ 渐近稳定；V̇ 半负定需结合拉萨尔不变集原理。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>易错：A 的特征值实部全负是线性系统渐近稳定的充要条件；非线性系统在平衡点线性化后，若线性化系统渐近稳定，则原系统局部渐近稳定；临界情形需高阶项判断。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">24｜典型例题：二阶系统指标计算</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>公式会背但代入错；ζ、ω<sub>n</sub> 与 ω<sub>d</sub> 混；调节时间误差带选错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：Φ(s)=25/(s²+4s+25)。与标准式比较：ω<sub>n</sub>=5，2ζω<sub>n</sub>=4 ⇒ ζ=0.4，ω<sub>d</sub>=5√(1−0.16)=4.583。σ%=e<sup>−π·0.4/0.9165</sup>×100%≈25.4%；t<sub>p</sub>=π/4.583≈0.686 s；t<sub>s</sub>≈3.5/(0.4×5)=1.75 s（5%），4.4/2=2.2 s（2%）。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>易错：先识别标准式，再找 ω<sub>n</sub>、ζ；不要直接把 4 当 ζ。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">25｜典型例题：稳态误差与型别</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>把 K<sub>v</sub> 写成 K；忘记系统必须稳定；输入类型判断错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：G(s)=10/[s(s+1)(s+2)]，单位负反馈。这是 I 型系统；K<sub>v</sub>=lim<sub>s→0</sub>sG(s)=10/2=5；单位斜坡输入 e<sub>ss</sub>=1/K<sub>v</sub>=0.2；单位阶跃 e<sub>ss</sub>=0；单位加速度 e<sub>ss</sub>=∞。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>先验证闭环稳定，再用终值定理；若不稳定，稳态误差无意义。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">26｜典型例题：根轨迹与虚轴交点</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>渐近线质心/角度算错；虚轴交点只代 s=jω 不解方程；分离点不检验。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：G(s)=K*/[s(s+1)(s+2)]（负反馈）。n=3，m=0：渐近线 3 条，σ<sub>a</sub>=(0−1−2)/3=−1，φ<sub>a</sub>=60°、180°、300°。特征方程 s³+3s²+2s+K*=0；劳斯表 s¹ 行 (6−K*)/3，临界 K*=6；辅助方程 3s²+6=0 ⇒ s=±j√2。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>根轨迹与虚轴交点：s=±j√2，K*=6；K*&lt;6 稳定，K*=6 临界，K*>6 不稳定。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">27｜典型例题：奈氏判据判定稳定性</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>P 取错；N 方向取反；曲线过 (−1,j0) 仍下结论。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：开环稳定 P=0，某系统的奈氏曲线顺时针包围 (−1,j0) 1 圈。按逆时针为正，N=−1；Z=P−N=0−(−1)=1，闭环有 1 个右半平面极点，不稳定。若逆时针包围 1 圈，N=1，则 Z=P−N=−1，与 Z≥0 矛盾，说明 P 或 N 的计数有误。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>奈氏判据：Z=P−N；稳定 ⇔ Z=0；P 是开环右半平面极点数。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">28｜典型例题：状态空间求传递函数</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>矩阵求逆错；C、B 乘法顺序错；漏 D。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：A=[[0,1],[−2,−3]]，B=[0,1]<sup>T</sup>，C=[1,0]，D=0。sI−A=[[s,−1],[2,s+3]]，逆矩阵为 1/(s²+3s+2)·[[s+3,1],[−2,s]]。乘 B 得 [1,s]<sup>T</sup>/(s²+3s+2)，再乘 C 得 G(s)=1/(s²+3s+2)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>同时可验证：Q<sub>c</sub>=[B AB]=[[0,1],[1,−3]] 满秩，Q<sub>o</sub>=[C;CA]=[[1,0],[0,1]] 满秩，系统既能控又能观。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">29｜典型例题：描述函数法求极限环</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>描述函数 N(A) 写错；交点频率/振幅对应错；稳定性判据不会。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：理想继电器特性（输出 ±M），描述函数 N(A)=4M/(πA)。自振条件 G(jω)=−1/N(A)=−πA/(4M)。先由 G(jω) 的相角等于 −180° 求 ω，再由幅值相等求 A。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>描述函数法是基波近似，适用于非线性环节奇对称、线性部分低通较好的场合；交点只是必要条件，还需判稳定性。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">30｜典型例题：离散系统稳定性</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>用 s 域劳斯直接判；双线性变换后忘记整理；z=1 在单位圆上算稳定。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：闭环特征方程 z²−1.5z+0.5=0，根 z=1、z=0.5。z=1 在单位圆上，系统临界稳定（不是渐近稳定）；若特征方程为 z²−0.5z+0.1=0，两根模都小于 1，渐近稳定。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>离散系统渐近稳定：所有闭环特征根严格位于单位圆内；单位圆上为临界。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">31｜校正与复合控制：先指标后结构</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>超前/滞后选择不看指标；复合控制前馈/反馈混淆；校正后不校验。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>超前校正提高相角裕度、加快响应；滞后校正提高低频增益、改善稳态精度；滞后-超前兼顾。复合控制：按输入补偿（前馈）提高跟踪精度，按扰动补偿（前馈）抑制扰动；前馈不改变闭环稳定性，但需要可测信号。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>校正设计顺序：稳态误差 → 动态指标 → 选网络 → 验算裕度/带宽 → 必要时迭代。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">32｜非线性相平面：奇点与极限环</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>奇点类型与特征根关系记错；极限环方向判断错；相轨迹不能相交。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>相平面奇点：特征根为两个负实根 → 稳定节点；两个正实根 → 不稳定节点；一正一负 → 鞍点；共轭复根实部为负 → 稳定焦点；实部为正 → 不稳定焦点；纯虚根 → 中心。极限环是孤立闭轨；相轨迹除奇点外不能相交。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>画相平面：先求奇点，再判类型，最后画极限环/分界线；注意 ẋ 的符号决定运动方向。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">33｜梅森公式典型结构：前向通路与回路</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>前向通路找错；回路漏乘；互不接触回路判断错；Δ<sub>k</sub> 符号错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>步骤：①找从输入到输出的所有前向通路 P<sub>k</sub>；②找所有单独回路 L<sub>a</sub>；③找两两、三三互不接触回路；④Δ=1−ΣL<sub>a</sub>+ΣL<sub>a</sub>L<sub>b</sub>−…；⑤对每条前向通路，Δ<sub>k</sub> 是去掉与它接触的回路后的特征式；⑥Φ=ΣP<sub>k</sub>Δ<sub>k</sub>/Δ。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>易错：回路增益符号由回路内所有环节增益相乘再乘反馈符号决定；负反馈为负；前向通路不能重复经过同一结点。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">34｜扰动误差与复合控制：先列方程</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>扰动误差漏掉；前馈补偿传递函数写错；把扰动误差当给定误差。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>扰动误差：令给定输入 R(s)=0，按结构图列方程求 E(s)/N(s)，再用终值定理。复合控制：按输入补偿的前馈利用逆模型思想提高跟踪精度；按扰动补偿的前馈用于抵消扰动到输出的通道。前馈不改变闭环极点，但可提高跟踪/抗扰精度。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>做题先画结构图，标出扰动作用点，再写各点信号关系；不要直接套单位反馈公式。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">35｜频域校正：期望特性与指标换算</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>超前/滞后网络参数与指标关系不清；校正后不校验；时域/频域指标换算错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>超前校正利用超前网络的相角超前提高 γ，通常放在中频段，提高快速性；滞后校正利用高频衰减降低 ω<sub>c</sub>，提高低频增益和稳态精度，但响应变慢；滞后-超前兼顾。设计后要校验 γ、K<sub>g</sub>、ω<sub>c</sub>、σ%、t<sub>s</sub>、e<sub>ss</sub>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>经验：γ 增大→超调减小；ω<sub>c</sub> 增大→响应加快；低频增益增大→稳态误差减小。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">36｜状态空间标准型与对偶</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>可控标准型/能观标准型矩阵写错；对偶关系不清；线性变换方向错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>可控标准型：A 的最后一行由特征多项式系数构成，B=[0,…,0,1]<sup>T</sup>，C=[b<sub>0</sub>,…,b<sub>n−1</sub>]；能观标准型与可控标准型对偶：A<sub>o</sub>=A<sub>c</sub><sup>T</sup>，B<sub>o</sub>=C<sub>c</sub><sup>T</sup>，C<sub>o</sub>=B<sub>c</sub><sup>T</sup>。对偶系统：能控性↔能观性、状态反馈↔观测器。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>线性变换 x=Pz：A→P<sup>−1</sup>AP，B→P<sup>−1</sup>B，C→CP；特征值/传递函数不变。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f3faf8;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">37｜李雅普诺夫典型题：线性系统判稳</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">易错：</strong>李雅普诺夫方程符号错；Q 取负定；解出 P 不判正定。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：A=[[0,1],[−2,−3]]，取 Q=I，解 A<sup>T</sup>P+PA=−I。设 P=[[p<sub>11</sub>,p<sub>12</sub>],[p<sub>12</sub>,p<sub>22</sub>]]，解线性方程组得 P；若 P 正定（p<sub>11</sub>>0，det P>0），则系统渐近稳定。也可先看特征值：λ²+3λ+2=0，λ=−1,−2，实部全负，稳定。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>线性系统：A 的特征值实部全负 ⇔ 渐近稳定；李雅普诺夫方程可用于非线性/时变系统及构造 V 函数。</p>
+    </section><section style="margin:18px 0 6px;padding:12px 14px;background:#eef7f1;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#14532d;"><strong>避坑口诀：</strong>传函零初始；梅森看回路；劳斯看首列；全零行用辅助；稳态先判稳；型别看积分；二阶看阻尼；根轨迹看 K*；奈氏数圈看方向；裕度对应频率；超前提裕度，滞后提精度；积分去误差但降稳定，微分加阻尼但怕噪声；离散看单位圆；能控能观看秩；状态反馈 A−BK，观测器 A−LC。</p>
+    </section>
+</section>
+<script>
+async function copyArticle() {
+  var article = document.getElementById('article');
+  var btn = document.getElementById('copyBtn');
+  var html = article.outerHTML;
+  var text = article.innerText;
+  var ok = false;
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], {type: 'text/html'}),
+        'text/plain': new Blob([text], {type: 'text/plain'})
+      })]);
+      ok = true;
+    }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      var range = document.createRange();
+      range.selectNode(article);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      ok = document.execCommand('copy');
+      sel.removeAllRanges();
+    } catch (e) { ok = false; }
+  }
+  btn.textContent = ok ? '已复制，去公众号粘贴' : '复制失败，请全选后 Ctrl+C';
+  btn.classList.toggle('done', ok);
+  setTimeout(function () {
+    btn.textContent = '复制本篇到公众号';
+    btn.classList.remove('done');
+  }, 3500);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027考研数学易错题详版</title>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; padding: 0; background: #eef2f7; -webkit-font-smoothing: antialiased; }
+  .topbar { position: sticky; top: 0; z-index: 999; background: #123a5f; border-bottom: 2px solid #c9a227; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  .topbar-inner { max-width: 677px; margin: 0 auto; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; box-sizing: border-box; }
+  .nav-link { display: inline-block; padding: 6px 10px; color: #f4f8fc; font-size: 13px; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .nav-link:hover { background: rgba(255,255,255,0.12); }
+  .copy-btn { padding: 7px 14px; border: 0; border-radius: 6px; background: #c9a227; color: #123a5f; font-size: 13px; font-weight: 700; cursor: pointer; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .copy-btn:hover { background: #d8b23a; }
+  .copy-btn.done { background: #4ade80; color: #052e16; }
+  @media (max-width: 360px) { .topbar-inner { padding: 7px 8px; } .nav-link { padding: 5px 8px; font-size: 12px; } .copy-btn { padding: 6px 10px; font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="nav-link" href="index.html">← 返回目录</a>
+    <button id="copyBtn" class="copy-btn" onclick="copyArticle()">复制本篇到公众号</button>
+  </div>
+</div>
+<section id="article" style="max-width:677px;margin:0 auto;padding:0 0 28px;background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.8;color:#2b3440;letter-spacing:0.3px;box-sizing:border-box;">
+<section style="padding:30px 22px 26px;background:#123a5f;border-top:6px solid #c9a227;">
+    <p style="margin:0 0 12px;font-size:12px;line-height:1.5;color:#f1d58a;letter-spacing:3px;font-weight:700;">2027 考研 · 详版</p>
+    <p style="margin:0;font-size:27px;line-height:1.4;color:#ffffff;font-weight:700;letter-spacing:1px;">数学 · 易错题详版</p>
+    <p style="margin:10px 0 0;font-size:14px;line-height:1.7;color:#d9e6f2;">高等数学 · 线性代数 · 概率论与数理统计</p>
+    <section style="margin:20px 0 0;padding:12px 14px;background:rgba(255,255,255,0.10);border-left:4px solid #c9a227;border-radius:4px;">
+      <p style="margin:0;font-size:13px;line-height:1.7;color:#f4f8fc;"><strong style="color:#f1d58a;">本篇包含：</strong>55 个易错点/例题 + 公式速记 + 典型反例</p>
+    </section>
+  </section>
+<section style="margin:34px 0 18px;padding:0 0 10px;border-bottom:2px solid #c0392b;">
+      <p style="margin:0;font-size:12px;color:#b8860b;letter-spacing:2px;font-weight:700;">PART 01</p>
+      <p style="margin:4px 0 0;font-size:22px;line-height:1.4;color:#c0392b;font-weight:700;">数学 · 易错题详版</p>
+      <p style="margin:6px 0 0;font-size:13px;line-height:1.6;color:#6b7280;">高等数学 / 线性代数 / 概率论与数理统计</p>
+    </section><p style="margin:22px 0 10px;font-size:17px;font-weight:700;color:#123a5f;"><span style="color:#c0392b;">▎</span>高等数学</p><section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">01｜极限计算：先判断类型，再选方法</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>看到 1<sup>∞</sup> 直接写 1；加减项里直接用等价无穷小；洛必达不管是不是未定式。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>七种未定式：0/0、∞/∞、0·∞、∞−∞、1<sup>∞</sup>、0<sup>0</sup>、∞<sup>0</sup>。乘除因子可用等价无穷小；加减项首项抵消时，先提公因式或泰勒展开。1<sup>∞</sup> 用 e<sup>lim v(u−1)</sup>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>lim<sub>x→0</sub>(tan x − sin x)/x³：tan x(1 − cos x) ~ x·x²/2 = x³/2，故极限为 1/2；lim<sub>x→0</sub>(cos x)<sup>1/x²</sup> = e<sup>−1/2</sup>。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">02｜洛必达、夹逼、单调有界：条件比结论重要</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>非未定式用洛必达；数列极限直接求导；导数比极限不存在就判原极限不存在；夹逼两边极限不相等也下结论；单调有界不验证条件。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>洛必达三条件：未定式、可导、导数比极限存在或为 ∞。反例：lim<sub>x→∞</sub>(x + sin x)/x = 1，但导数比 1 + cos x 振荡无极限。数列先转函数或使用 Stolz；夹逼必须“同极限”；单调有界定理要分别验证单调性与有界性。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>常用等价：x − sin x ~ x³/6；tan x − x ~ x³/3；x − arctan x ~ x³/3；arcsin x − x ~ x³/6；ln(1+x) − x ~ −x²/2；e<sup>x</sup> − 1 − x ~ x²/2。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">03｜连续与间断：连续不一定可导</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把“连续”当“可导”；分段点直接套求导公式；间断点分类混乱。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>可导 ⇒ 连续，反之不成立。|x| 在 0 连续不可导；x<sup>1/3</sup> 在 0 连续，导数为无穷大。间断点：第一类（可去、跳跃），第二类（无穷、振荡）。分段点用左右导数定义判断。闭区间连续函数有有界性、最值定理、介值定理、零点定理。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>x = 0 是 sin(1/x) 的振荡间断点；x = 0 是 1/x 的无穷间断点；x = 0 是 |x|/x 的跳跃间断点。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">04｜导数与微分：定义是分段点的唯一标准</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>分段点直接求导；反函数二阶导写成 1/x″；参数方程二阶导漏除 x′(t)；隐函数求导符号错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>分段点看左右导数是否存在且相等；反函数 d²y/dx² = −x″/(x′)³；参数方程 d²y/dx² = [y″x′ − y′x″]/(x′)³；隐函数 F(x,y)=0 时 y′ = −F<sub>x</sub>/F<sub>y</sub>；幂指函数用对数求导；高阶导可用莱布尼茨公式。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：y = ln(x + √(x²+a²))，y′ = 1/√(x²+a²)；y = arctan x，y′ = 1/(1+x²)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">05｜中值定理：辅助函数是得分点</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>只会背定理不会构造；罗尔定理不验证三个条件；泰勒展开点选错；余项写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>罗尔：闭区间连续、开区间可导、端点函数值相等。拉格朗日与柯西是罗尔的推广。构造思路：见 f′+gf 构造 e<sup>∫g</sup>f；见 ξf′(ξ)+f(ξ) 构造 xf(x)；见 f′−f 构造 e<sup>−x</sup>f；见 f′/f 构造 ln f。泰勒公式要写清展开点与余项。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>常用泰勒展开：e<sup>x</sup>、sin x、cos x、ln(1+x)、1/(1−x)、(1+x)<sup>α</sup>；证明不等式、零点个数、极限时优先考虑泰勒。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">06｜不定积分与定积分：公式和结构要熟</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>∫1/x dx 写成 ln x 忘绝对值；分部积分符号错；变限积分被积函数含 x 仍直接套公式；对称区间不判断奇偶。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>∫1/x dx = ln|x| + C；∫sec x dx = ln|sec x + tan x| + C；∫1/(a²+x²)dx = (1/a)arctan(x/a)+C；∫1/√(a²−x²)dx = arcsin(x/a)+C。变限求导：d/dx∫<sub>u</sub><sup>v</sup>f(t)dt = f(v)v′ − f(u)u′，含 x 先换元或拆分。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>区间再现：∫<sub>a</sub><sup>b</sup>f(x)dx = ∫<sub>a</sub><sup>b</sup>f(a+b−x)dx；华里士公式：∫<sub>0</sub><sup>π/2</sup>sin<sup>n</sup>x dx = (n−1)/n·I<sub>n−2</sub>，I<sub>0</sub>=π/2，I<sub>1</sub>=1。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">07｜反常积分与定积分应用：先看瑕点</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把 ∫<sub>1</sub><sup>∞</sup>1/x<sup>p</sup> 与 ∫<sub>0</sub><sup>1</sup>1/x<sup>p</sup> 的收敛条件记反；漏掉瑕点；旋转体体积公式用错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>无穷区间：p > 1 收敛；瑕积分（0 处）：p &lt; 1 收敛；p = 1 都发散。比较判别法、极限形式要会。定积分应用：面积、绕 x/y 轴旋转体体积、弧长、物理应用；参数方程与极坐标下弧长公式不同。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>绕 x 轴：V = π∫<sub>a</sub><sup>b</sup>y²dx；绕 y 轴（柱壳法）：V = 2π∫<sub>a</sub><sup>b</sup>x|y|dx。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">08｜多元函数微分：偏导存在不等于可微</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>认为偏导存在就连续或可微；链式法则漏项；隐函数公式符号错；方向导数与梯度关系不清。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>关系：偏导连续 ⇒ 可微 ⇒ 连续且偏导存在；反之都不成立。反例：f(x,y)=xy/(x²+y²)（(0,0) 处为 0），偏导存在但不连续。复合函数用链式法则；隐函数 F(x,y,z)=0 时 z<sub>x</sub>=−F<sub>x</sub>/F<sub>z</sub>；方向导数 = 梯度·单位方向；梯度方向是最大方向导数方向。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>极值：驻点处 A=f<sub>xx</sub>、B=f<sub>xy</sub>、C=f<sub>yy</sub>，AC−B²>0 时 A>0 极小、A&lt;0 极大；&lt;0 非极值；=0 不确定。条件极值用拉格朗日乘数法。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">09｜二重、三重积分：先画域，再定限</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>交换积分次序上下限写反；极坐标漏乘 r；对称性用错区域；球坐标漏 r²sinφ。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>二重积分先画区域，确定“先谁后谁”；极坐标 dxdy = r dr dθ；轮换对称要求区域关于 y=x 对称；奇偶对称要求区域关于坐标轴对称。三重积分：柱坐标 dv = r dr dθ dz；球坐标 dv = r² sinφ dr dφ dθ。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：∫∫<sub>x²+y²≤a²</sub>(x²+y²)dxdy = ∫<sub>0</sub><sup>2π</sup>∫<sub>0</sub><sup>a</sup>r²·r dr dθ = πa⁴/2。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">10｜微分方程：通解、特解、重根</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>通解任意常数个数写错；非齐次特解不乘 x<sup>k</sup>；一阶线性公式符号错；欧拉方程不会换元。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>一阶线性 y′+P(x)y=Q(x)：y=e<sup>−∫P</sup>(∫Qe<sup>∫P</sup>dx+C)。可降阶：缺 y 令 p=y′，缺 x 令 p(y)。二阶常系数齐次：特征根单根、重根、共轭复根；非齐次特解：f=P<sub>m</sub>(x)e<sup>αx</sup> 设 x<sup>k</sup>Q<sub>m</sub>(x)e<sup>αx</sup>，k 为 α 的重数；f=e<sup>αx</sup>(P<sub>l</sub>cosβx+P<sub>n</sub>sinβx) 时 k 为 α±iβ 的重数。欧拉方程令 x=e<sup>t</sup>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：y″−2y′+y=e<sup>x</sup>，1 是二重特征根，特解 y*=(1/2)x²e<sup>x</sup>。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">11｜无穷级数：先判敛，再求和</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把 u<sub>n</sub>→0 当级数收敛的充分条件；比值法 ρ=1 仍下结论；幂级数端点不单独验；交错级数不验证单调递减；傅里叶级数间断点写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>正项级数：比较、比值、根值、积分判别法；p 级数 p>1 收敛。交错级数：u<sub>n</sub> 单调递减趋于 0 时收敛，余项 |R<sub>n</sub>|≤u<sub>n+1</sub>。幂级数先求 R，再验端点；逐项求导/积分后收敛域可能变化。傅里叶级数在间断点收敛到左右极限平均。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>Σx<sup>n</sup>/n：R=1，x=−1 收敛、x=1 发散，和函数 −ln(1−x)，x∈[−1,1)。常用展开：e<sup>x</sup>、sin x、cos x、ln(1+x)、1/(1−x)、(1+x)<sup>α</sup>。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">12｜函数性态与渐近线：单调、凹凸、拐点</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把 f′(x)=0 的点都当极值点；拐点写成 f″(x)=0 的点；渐近线只找水平渐近线。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>极值看 f′ 变号，驻点不一定是极值点；拐点看 f″ 变号，f″=0 不一定是拐点（如 y=x⁴ 在 0 处）。渐近线：水平 y=b 看 x→±∞；铅直 x=a 看 x→a 时 f→∞；斜渐近线 y=ax+b，a=lim f(x)/x，b=lim[f(x)−ax]。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>曲率 K=|y″|/(1+y′²)<sup>3/2</sup>，曲率半径 R=1/K（数一、数二）。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">13｜定积分证明：保号性、估值、中值</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>证明不等式时忽略积分区间；不会用积分中值定理；柯西不等式形式记错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>若 f(x)≥0，则 ∫<sub>a</sub><sup>b</sup>f(x)dx≥0（a&lt;b）；估值：m(b−a)≤∫f≤M(b−a)；积分中值定理：∫<sub>a</sub><sup>b</sup>f(x)dx=f(ξ)(b−a)。柯西不等式：(∫<sub>a</sub><sup>b</sup>fg dx)²≤∫f²dx·∫g²dx。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>证明题常见思路：移项构造变限积分 F(x)，求导判单调；或利用被积函数放缩。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">14｜空间解析几何：平面与直线（数一）</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>平面点法式符号错；直线方向向量与平面法向量混；点到平面距离公式漏绝对值；夹角公式用错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>平面：A(x−x<sub>0</sub>)+B(y−y<sub>0</sub>)+C(z−z<sub>0</sub>)=0，法向量 n=(A,B,C)。直线：对称式 (x−x<sub>0</sub>)/m=(y−y<sub>0</sub>)/n=(z−z<sub>0</sub>)/p，方向向量 s=(m,n,p)。点到平面距离：|Ax<sub>0</sub>+By<sub>0</sub>+Cz<sub>0</sub>+D|/√(A²+B²+C²)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>两平面夹角余弦 = |n<sub>1</sub>·n<sub>2</sub>|/(|n<sub>1</sub>||n<sub>2</sub>|)；直线与平面夹角正弦 = |s·n|/(|s||n|)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">15｜多元微分几何应用（数一）</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>切平面与法线方程写反；曲线切线方向向量求错；方向导数最大值方向写成负梯度。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>曲面 F(x,y,z)=0 在点 P 处：法向量 n=(F<sub>x</sub>,F<sub>y</sub>,F<sub>z</sub>)(P)；切平面 F<sub>x</sub>(x−x<sub>0</sub>)+F<sub>y</sub>(y−y<sub>0</sub>)+F<sub>z</sub>(z−z<sub>0</sub>)=0；法线用对称式。曲线 x=x(t),y=y(t),z=z(t)：切向量 (x′,y′,z′)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>方向导数 ∂f/∂l=∇f·e<sub>l</sub>=f<sub>x</sub>cosα+f<sub>y</sub>cosβ；最大值为 |∇f|，方向为梯度方向。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">16｜曲线积分与格林公式（数一）</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>第二类曲线积分方向搞反；格林公式漏负号；路径无关条件不检查单连通区域；补线时方向错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>第一类曲线积分与方向无关；第二类曲线积分与方向有关，反向变号。格林公式：∮<sub>L</sub>P dx+Q dy=∫∫<sub>D</sub>(Q<sub>x</sub>−P<sub>y</sub>)dxdy，L 为区域 D 的正向边界（逆时针）。路径无关：单连通区域上 P<sub>y</sub>=Q<sub>x</sub>；此时存在 u(x,y) 使 du=P dx+Q dy。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>补线法：添加辅助线段构成封闭曲线，用格林公式后再减去辅助线上的积分；注意辅助线方向。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">17｜曲面积分与高斯、斯托克斯（数一）</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>第二类曲面积分侧向搞反；高斯公式外侧条件；斯托克斯方向与右手法则不一致；投影区域符号错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>第一类曲面积分 ∫∫<sub>Σ</sub>f dS；第二类 ∫∫<sub>Σ</sub>P dydz+Q dzdx+R dxdy，侧向决定符号。高斯公式：∫∫<sub>Σ</sub>P dydz+Q dzdx+R dxdy=∫∫∫<sub>Ω</sub>(P<sub>x</sub>+Q<sub>y</sub>+R<sub>z</sub>)dV，Σ 为外侧。斯托克斯：∮<sub>Γ</sub>P dx+Q dy+R dz=∫∫<sub>Σ</sub>(∇×F)·n dS，方向符合右手法则。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>补面法：添加辅助曲面封闭，用高斯公式后减去辅助面上的积分；辅助面方向要与封闭曲面一致。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">18｜微分方程综合应用：先建模再求解</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>变化率问题不会设变量；几何应用切线/法线方程写错；初始条件漏用；解完不回到实际意义。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>建立微分方程：把“变化率”写成导数，找出量与量的关系，确定初始条件；几何应用先写切线斜率 y′，再写切线/法线方程。一阶线性、可分离、齐次、二阶常系数要能识别。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：冷却问题 dT/dt=−k(T−T<sub>0</sub>)；增长模型 dN/dt=rN(1−N/K)；几何问题先画图设切点 (x,y)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">19｜傅里叶级数：狄利克雷收敛定理（数一）</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>间断点直接写 f(x)；正弦/余弦级数延拓方式搞错；系数公式漏 1/π；周期不是 2π 时不会换元。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>2π 周期：f(x)~a<sub>0</sub>/2+Σ(a<sub>n</sub>cos nx+b<sub>n</sub>sin nx)，a<sub>n</sub>=1/π∫<sub>−π</sub><sup>π</sup>f cos nx dx，b<sub>n</sub>=1/π∫<sub>−π</sub><sup>π</sup>f sin nx dx。狄利克雷定理：连续点收敛到 f(x)；间断点收敛到 [f(x+)+f(x−)]/2；端点收敛到 [f(π+)+f(−π+)]/2。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>正弦级数：奇延拓，a<sub>n</sub>=0；余弦级数：偶延拓，b<sub>n</sub>=0；周期为 2l 时先换元 t=πx/l。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">20｜典型例题：极限与积分，先定阶再计算</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>看到极限就洛必达；定积分直接硬算；忘记点 0 是否为瑕点。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例 1：lim<sub>x→0</sub>(e<sup>x</sup>−1−x)/(x sin x)。分子 ~ x²/2，分母 ~ x²，极限 1/2。例 2：∫<sub>0</sub><sup>1</sup>x ln x dx。分部积分得 [x²/2·ln x−x²/4]<sub>0</sub><sup>1</sup>=−1/4；x→0<sup>+</sup> 时 x²ln x→0。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>积分上限/下限出现 0 且被积函数无界时，要按反常积分处理；能直接求原函数的先求原函数。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">21｜典型例题：交换积分次序与极坐标</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>上下限直接照抄；极坐标漏 r；区域草图不画。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：∫<sub>0</sub><sup>1</sup>dx∫<sub>x</sub><sup>1</sup>f(x,y)dy。区域：0≤x≤1，x≤y≤1，即由 y=x、y=1、x=0 围成。交换次序：∫<sub>0</sub><sup>1</sup>dy∫<sub>0</sub><sup>y</sup>f(x,y)dx。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>极坐标区域：圆 x²+y²≤a² 对应 0≤r≤a，0≤θ≤2π；圆 x²+y²≤2x 对应 r≤2cosθ，−π/2≤θ≤π/2。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">22｜典型例题：中值定理证明不等式</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>辅助函数构造错；罗尔定理条件不写；导数符号判断错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：证明当 x>0 时 e<sup>x</sup>>1+x。令 f(t)=e<sup>t</sup>，在 [0,x] 上用拉格朗日：e<sup>x</sup>−e<sup>0</sup>=e<sup>ξ</sup>(x−0)，ξ∈(0,x)。因为 e<sup>ξ</sup>>1，所以 e<sup>x</sup>−1>x，即 e<sup>x</sup>>1+x。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>证明含 ξ 的等式/不等式，先写定理条件，再估计 ξ 所在区间的导数范围。</p>
+    </section><p style="margin:22px 0 10px;font-size:17px;font-weight:700;color:#123a5f;"><span style="color:#c0392b;">▎</span>线性代数</p><section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">01｜行列式：行列式是一个数</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把行列式与矩阵混为一谈；行变换时符号/倍数处理错；按行展开符号错；范德蒙德公式记错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>行列式是数，矩阵是数表。交换两行变号；某行乘 k 行列式乘 k；某行加另一行倍数不变；上三角行列式为对角线乘积；按行（列）展开注意代数余子式符号 (−1)<sup>i+j</sup>。范德蒙德行列式：∏<sub>1≤j&lt;i≤n</sub>(x<sub>i</sub>−x<sub>j</sub>)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>克拉默法则只适用于方程个数等于未知数个数且 |A|≠0 的线性方程组。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">02｜矩阵运算：没有交换律与消去律</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>AB=0 ⇒ A=0 或 B=0；AB=AC 且 A≠0 ⇒ B=C；(AB)<sup>T</sup>=A<sup>T</sup>B<sup>T</sup>；(AB)<sup>−1</sup>=A<sup>−1</sup>B<sup>−1</sup>。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>矩阵乘法不满足交换律、消去律。反例：A=[[1,0],[0,0]]，B=[[0,0],[1,0]]，AB=0 但 A、B 均非零。转置与求逆都“反序”：(AB)<sup>T</sup>=B<sup>T</sup>A<sup>T</sup>，(AB)<sup>−1</sup>=B<sup>−1</sup>A<sup>−1</sup>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>对称矩阵：A<sup>T</sup>=A；反对称矩阵：A<sup>T</sup>=−A，主对角线为 0。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">03｜逆矩阵与伴随矩阵：公式成组记</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>(A+B)<sup>−1</sup>=A<sup>−1</sup>+B<sup>−1</sup>；(AB)*=A*B*；忘记 AA*=|A|E；|A*| 的指数写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>A 可逆 ⇔ |A|≠0 ⇔ r(A)=n ⇔ 齐次 Ax=0 只有零解。AA*=|A|E；A<sup>−1</sup>=A*/|A|；|A*|=|A|<sup>n−1</sup>；(A*)*=|A|<sup>n−2</sup>A（n≥2）；(AB)*=B*A*；(A<sup>T</sup>)*=(A*)<sup>T</sup>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>求二阶矩阵的逆：[[a,b],[c,d]]<sup>−1</sup> = 1/(ad−bc)·[[d,−b],[−c,a]]（ad−bc≠0）。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">04｜初等变换与秩：秩是不变量</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>认为初等变换会改变秩；忘记行、列变换可以同时用；秩不等式记不全；等价标准形写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>初等行/列变换不改变矩阵的秩；矩阵等价 ⇔ 同型且秩相等。行阶梯形中非零行数就是秩。r(AB)≤min{r(A),r(B)}；r(A+B)≤r(A)+r(B)；Sylvester：r(AB)≥r(A)+r(B)−n；AB=0 ⇒ r(A)+r(B)≤n。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例题：A 为 m×n，B 为 n×p，若 AB=0，则 r(A)+r(B)≤n，这是选择题高频结论。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">05｜向量组线性相关性：部分与整体</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把“部分相关⇒整体相关”“整体无关⇒部分无关”“向量个数大于维数必相关”这些结论的方向搞反。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>整体无关 ⇒ 部分无关；部分相关 ⇒ 整体相关；n+1 个 n 维向量必线性相关。线性相关 ⇔ 至少有一个向量可由其余向量线性表出；向量组秩 = 极大无关组所含向量个数。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>判断线性相关性：将向量按列排成矩阵，作初等行变换看秩；秩小于向量个数则线性相关。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">06｜线性方程组：有解、唯一解、无穷多解</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>r(A)=r(A|b) 就判唯一解；基础解系个数写成 n−r(A|b)；非齐次通解结构写错；同解/公共解不会处理。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>Ax=b 有解 ⇔ r(A)=r(A|b)；唯一解 ⇔ r=n；无穷多解 ⇔ r&lt;n。齐次 Ax=0 的基础解系含 n−r(A) 个向量，通解为它们的线性组合；非齐次通解 = 齐次通解 + 一个特解。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>若 r(A)=r(A|b)=r，则自由未知量个数为 n−r；自由未知量取单位向量组，回代求基础解系。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">07｜特征值与特征向量：和、积、派生</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>特征向量可以为零；不同特征值的特征向量一定正交；A* 的特征值直接写 |A|/λ（A 不一定可逆）；重根与可对角化关系不清。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>特征向量非零；不同特征值对应特征向量线性无关，只有实对称矩阵才保证正交。Σλ<sub>i</sub>=tr(A)，Πλ<sub>i</sub>=|A|。A 可逆时：A<sup>−1</sup> 的特征值 1/λ，A* 的特征值 |A|/λ；f(A) 的特征值 f(λ)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：3 阶矩阵 A 的特征值为 1、2、3，则 |A|=6，tr(A)=6，A<sup>−1</sup> 的特征值为 1、1/2、1/3。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">08｜相似对角化：先看几何重数</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>特征值相同就相似；有 n 个特征值就可对角化；重特征值一定不可对角化；忘记相似不变量。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>相似 B=P<sup>−1</sup>AP，保持特征值、秩、迹、行列式、特征多项式；反之不成立。n 个互异特征值 ⇒ 可对角化；重根 λ<sub>i</sub> 需几何重数 n−r(λ<sub>i</sub>E−A)=代数重数。实对称矩阵一定可正交对角化。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>若 A 可对角化，A=PΛP<sup>−1</sup>，则 A<sup>n</sup>=PΛ<sup>n</sup>P<sup>−1</sup>；这是求高次幂的标准方法。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">09｜合同与二次型：相似、合同、等价</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>合同就是相似；合同保持特征值；正定只看顺序主子式（忘记前提是实对称）；惯性指数不会求。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>合同 B=C<sup>T</sup>AC（C 可逆），保持秩与正、负惯性指数，不保持特征值；相似保持特征值。实对称矩阵正交相似 ⇒ 合同。正定 ⇔ 特征值全正 ⇔ 顺序主子式全正 ⇔ 合同于单位矩阵 E。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>二次型标准形：正交变换法化标准形，系数为特征值；配方法化标准形，系数不唯一但正负惯性指数唯一。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">10｜施密特正交化与正交矩阵</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>正交化后忘记单位化；分母写错；正交矩阵性质记不全。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>β<sub>1</sub>=α<sub>1</sub>；β<sub>2</sub>=α<sub>2</sub>−[(α<sub>2</sub>,β<sub>1</sub>)/(β<sub>1</sub>,β<sub>1</sub>)]β<sub>1</sub>；β<sub>3</sub>=α<sub>3</sub>−[(α<sub>3</sub>,β<sub>1</sub>)/(β<sub>1</sub>,β<sub>1</sub>)]β<sub>1</sub>−[(α<sub>3</sub>,β<sub>2</sub>)/(β<sub>2</sub>,β<sub>2</sub>)]β<sub>2</sub>；最后 β<sub>i</sub>/||β<sub>i</sub>||。正交矩阵 Q<sup>T</sup>Q=E，行列式 ±1，保持内积与长度。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>实对称矩阵不同特征值的特征向量已正交，只需单位化；重特征值对应的特征向量需先施密特正交化再单位化。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">11｜行列式典型计算：化三角与展开</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>直接硬算展开；忽略行和相等、列和相等；递推行列式不会构造。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>常用技巧：行（列）和相等时全部加到第一行（列）；化上（下）三角；按含 0 多的行（列）展开；递推法；加边法。范德蒙德行列式：∏<sub>1≤j&lt;i≤n</sub>(x<sub>i</sub>−x<sub>j</sub>)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：各行元素之和相等时，把第 2 至 n 列加到第 1 列，提出公因子，再化三角。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">12｜矩阵方程与分块矩阵</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>AX=B 写成 X=BA<sup>−1</sup>；AXB=C 不会解；分块矩阵求逆公式错；分块矩阵行列式误用。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>AX=B ⇒ X=A<sup>−1</sup>B（A 可逆）；XA=B ⇒ X=BA<sup>−1</sup>；AXB=C ⇒ X=A<sup>−1</sup>CB<sup>−1</sup>。分块对角逆：[[A,0],[0,B]]<sup>−1</sup>=[[A<sup>−1</sup>,0],[0,B<sup>−1</sup>]]；分块上三角逆：[[A,C],[0,B]]<sup>−1</sup>=[[A<sup>−1</sup>,−A<sup>−1</sup>CB<sup>−1</sup>],[0,B<sup>−1</sup>]]。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>分块对角/三角行列式：|[[A,C],[0,B]]|=|A||B|；但一般分块矩阵不能直接按块展开。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">13｜向量空间、基与坐标（数一）</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>基与极大无关组混淆；坐标与过渡矩阵方向搞反；维数求错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>向量空间 V 的基：线性无关且能线性表出 V 中所有向量；基所含向量个数为维数。向量 α 在基下的坐标唯一；过渡矩阵 P 满足 (β<sub>1</sub>,…,β<sub>n</sub>)=(α<sub>1</sub>,…,α<sub>n</sub>)P；坐标变换公式 x=Px′（注意方向）。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：R<sup>n</sup> 的标准基 e<sub>1</sub>,…,e<sub>n</sub>；解空间 Ax=0 的基就是基础解系，维数 n−r(A)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">14｜线性方程组综合：含参数讨论</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>只看系数行列式；忽略增广矩阵；参数使 r(A)≠r(A|b) 时仍写无穷多解；基础解系取错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>含参数方程组：先算 |A|，|A|≠0 唯一解；|A|=0 时，代入参数看 r(A) 与 r(A|b)：r(A)≠r(A|b) 无解；r(A)=r(A|b)&lt;n 无穷多解。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：Ax=b 无穷多解时，通解 = 特解 + k<sub>1</sub>ξ<sub>1</sub>+…+k<sub>n−r</sub>ξ<sub>n−r</sub>，k<sub>i</sub> 为任意常数。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">15｜二次型综合：正定与最值</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>正定判据忘记“实对称”；顺序主子式只算前几个；特征值与二次型最值关系不清。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>二次型 f=x<sup>T</sup>Ax（A 实对称）。正定 ⇔ A 的特征值全正 ⇔ 各阶顺序主子式全正 ⇔ 合同于 E。正交变换 x=Qy 化 f=λ<sub>1</sub>y<sub>1</sub>²+…+λ<sub>n</sub>y<sub>n</sub>²，其中 λ<sub>i</sub> 为 A 的特征值。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>在 ||x||=1 下，f 的最大值为 λ<sub>max</sub>，最小值为 λ<sub>min</sub>；这是条件最值高频结论。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">16｜典型例题：A²=A 与特征值、秩</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>由 A²=A 直接说 A=E 或 A=0；忘记对角化条件；秩与特征值个数关系不清。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：A 为 n 阶矩阵，A²=A。则 A(A−E)=0，A 的特征值只能是 0 或 1；且 A 可对角化（最小多项式无重根），r(A)=tr(A)=特征值 1 的个数。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>若 A²=A 且 r(A)=r，则 |A+E|=(1+1)<sup>r</sup>·(0+1)<sup>n−r</sup>=2<sup>r</sup>；因为对角化后 diag(1,…,1,0,…,0)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">17｜典型例题：A* 与特征值</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>忘记 A* 的特征值是 |A|/λ；把 A*+E 的特征值直接写 |A|/λ+1 但 A 不可逆；行列式乘法错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：3 阶矩阵 A 的特征值为 1,2,3，求 |A*+E|。|A|=6，A* 的特征值为 6/1=6，6/2=3，6/3=2；A*+E 的特征值为 7,4,3；行列式为 7×4×3=84。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>一般地，若 A 可逆，A* = |A|A<sup>−1</sup>，所以 A* 的特征值为 |A|/λ<sub>i</sub>。</p>
+    </section><p style="margin:22px 0 10px;font-size:17px;font-weight:700;color:#123a5f;"><span style="color:#c0392b;">▎</span>概率论与数理统计</p><section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">01｜随机事件与概率：互斥不是独立</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>互斥就是独立；独立就是没有交集；P(A−B)=P(A)−P(B)；加法公式无条件用。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>互斥：AB=∅，P(AB)=0；独立：P(AB)=P(A)P(B)。当 P(A),P(B)>0 时，互斥 ⇒ 不独立。P(A−B)=P(A)−P(AB)；P(A∪B)=P(A)+P(B)−P(AB)；对立事件 P(Ā)=1−P(A)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>若 P(A)=0.5，P(B)=0.4，P(AB)=0.2，则 A、B 独立（0.5×0.4=0.2），但不互斥（P(AB)≠0）。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">02｜条件概率、全概率、贝叶斯</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>P(A|B) 与 P(B|A) 混用；贝叶斯分母写成 P(B) 或 P(A)；全概率的完备事件组不完整。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>P(A|B)=P(AB)/P(B)（P(B)>0）；乘法公式 P(AB)=P(B)P(A|B)。全概率：P(A)=ΣP(B<sub>i</sub>)P(A|B<sub>i</sub>)，{B<sub>i</sub>} 为完备事件组。贝叶斯：P(B<sub>i</sub>|A)=P(B<sub>i</sub>)P(A|B<sub>i</sub>)/P(A)，分母用全概率算。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>做题先写“已知什么、求什么”，再决定条件方向；贝叶斯题先设原因事件，再设结果事件。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">03｜一维随机变量：分布函数与密度</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>F(x) 左连续；连续型在单点有概率；密度函数不归一；由 F(x) 求概率区间开闭写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>F(x)=P(X≤x) 右连续、单调不减，F(−∞)=0，F(+∞)=1；P(a&lt;X≤b)=F(b)−F(a)；P(X=a)=F(a)−F(a−)。连续型 P(X=a)=0，f(x)≥0，∫f(x)dx=1，f 可改有限点。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>随机变量函数 Y=g(X)：先用分布函数法求 F<sub>Y</sub>(y)=P(g(X)≤y)，再求导得密度；单调时可用公式法。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">04｜常见分布：期望、方差与无记忆性</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>几何分布与指数分布记混；均匀分布方差写错；二项分布与泊松分布近似条件不清；正态标准化错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>X~B(n,p)：E=np，D=np(1−p)；P(λ)：E=D=λ；Geom(p)（首次成功所需试验次数）：E=1/p，D=(1−p)/p²；Exp(λ)：E=1/λ，D=1/λ²，无记忆性；U(a,b)：E=(a+b)/2，D=(b−a)²/12；N(μ,σ²)：E=μ，D=σ²。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>二项分布 n 大、p 小，λ=np 时可用泊松近似；正态标准化 Z=(X−μ)/σ~N(0,1)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">05｜二维随机变量：联合、边缘、条件</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>联合分布与边缘分布混淆；独立性判定只算一个点；二维正态不相关与独立关系记错；积分区域画错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>联合密度 f(x,y) 满足 f≥0、∫∫f=1；边缘 f<sub>X</sub>(x)=∫f(x,y)dy；条件 f(y|x)=f(x,y)/f<sub>X</sub>(x)（f<sub>X</sub>>0）。独立 ⇔ f(x,y)=f<sub>X</sub>(x)f<sub>Y</sub>(y)（几乎处处）。二维正态：不相关 ⇔ 独立。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>求 Z=X+Y 的分布：卷积公式 f<sub>Z</sub>(z)=∫f(x,z−x)dx；或先求分布函数再求导。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">06｜数字特征：期望、方差、协方差</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>E(XY)=EX·EY 无条件使用；D(X±Y)=DX±DY；Cov 公式符号错；ρ=0 就判独立。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>E(g(X))：离散 Σg(x<sub>i</sub>)p<sub>i</sub>，连续 ∫g(x)f(x)dx。D(X)=E(X²)−[E(X)]²；D(aX+b)=a²DX；D(X±Y)=DX+DY±2Cov(X,Y)；Cov(X,Y)=E(XY)−EX·EY；ρ=Cov/(σ<sub>X</sub>σ<sub>Y</sub>)，|ρ|≤1。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>独立 ⇒ 不相关；不相关只说明无线性关系，不一定独立；二维正态例外：不相关 ⇔ 独立。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">07｜大数定律与中心极限定理</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>中心极限定理要求总体正态；大数定律与中心极限定理的结论混用；把“依概率收敛”与“依分布收敛”混为一谈。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>辛钦大数定律：独立同分布、期望存在 ⇒ 样本均值依概率收敛于期望；伯努利大数定律：频率依概率收敛于概率。列维-林德伯格定理：独立同分布、方差有限 ⇒ 标准化和依分布收敛于 N(0,1)；棣莫弗-拉普拉斯是二项分布正态近似。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>中心极限定理用于近似计算：P(ΣX<sub>i</sub>≤a)≈Φ((a−nμ)/(σ√n))。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">08｜统计量：样本均值与样本方差</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>样本方差分母写成 n；认为 X̄ 与 S² 一定独立；正态总体下 t、χ²、F 统计量构造错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>S²=1/(n−1)Σ(X<sub>i</sub>−X̄)² 是 σ² 的无偏估计。正态总体下：X̄~N(μ,σ²/n)；(n−1)S²/σ²~χ²(n−1)；X̄ 与 S² 独立；(X̄−μ)/(S/√n)~t(n−1)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>两个正态总体：F=(S<sub>1</sub>²/σ<sub>1</sub>²)/(S<sub>2</sub>²/σ<sub>2</sub>²)~F(n<sub>1</sub>−1,n<sub>2</sub>−1)（在 H<sub>0</sub>:σ<sub>1</sub>²=σ<sub>2</sub>² 下）。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">09｜参数估计：矩估计与最大似然</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>矩估计与最大似然步骤混；最大似然不检查边界；无偏估计的函数仍无偏；有效性与一致性混淆。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>矩估计：令样本矩等于总体矩，解参数。最大似然：写似然 L(θ)=∏f(x<sub>i</sub>;θ)，取对数求导，令导数为 0，并检查边界；MLE 具有不变性：g(θ̂) 是 g(θ) 的 MLE。无偏：E(θ̂)=θ；有效：方差达到下界；一致（相合）：θ̂ 依概率收敛于 θ。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：X~E(λ)，λ 的矩估计与 MLE 都是 1/X̄（用样本均值）。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">10｜假设检验：两类错误与拒绝域</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>弃真、取伪两类错误混淆；α、β 含义写反；p 值与 α 比较方向错；单侧、双侧拒绝域混。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>α=P(拒绝 H<sub>0</sub>|H<sub>0</sub> 为真)=弃真概率；β=P(接受 H<sub>0</sub>|H<sub>0</sub> 为假)=取伪概率；1−β 为检验功效。p 值：在 H<sub>0</sub> 成立下，出现当前或更极端统计量的概率；p&lt;α 时拒绝 H<sub>0</sub>。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>正态总体均值检验：σ 已知用 U=(X̄−μ<sub>0</sub>)/(σ/√n)~N(0,1)；σ 未知用 t=(X̄−μ<sub>0</sub>)/(S/√n)~t(n−1)。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">11｜随机变量函数的分布：分布函数法最稳</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>直接套公式不判断单调性；分布函数区间写错；密度求导漏链式法则；混合型随机变量不会处理。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>分布函数法：F<sub>Y</sub>(y)=P(g(X)≤y)，把事件转化为 X 的范围，用 F<sub>X</sub> 表示，再对 y 求导得 f<sub>Y</sub>(y)。若 g 严格单调可导，f<sub>Y</sub>(y)=f<sub>X</sub>(g<sup>−1</sup>(y))·|d g<sup>−1</sup>(y)/dy|。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：X~N(0,1)，Y=X²，则 y>0 时 f<sub>Y</sub>(y)=1/√(2πy)·e<sup>−y/2</sup>，即 χ²(1) 分布。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">12｜二维均匀与二维正态：区域和参数</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>二维均匀密度写成 1/面积 错；积分区域不是矩形时独立判断错；二维正态边缘/条件分布参数写错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>二维均匀：f(x,y)=1/S<sub>D</sub>（(x,y)∈D），否则 0；若 D 不是矩形，X、Y 一般不独立。二维正态 (X,Y)~N(μ<sub>1</sub>,μ<sub>2</sub>,σ<sub>1</sub>²,σ<sub>2</sub>²,ρ)：边缘 X~N(μ<sub>1</sub>,σ<sub>1</sub>²)，Y~N(μ<sub>2</sub>,σ<sub>2</sub>²)；ρ=0 ⇔ 独立；条件分布仍为正态。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>二维正态的线性组合 aX+bY 仍服从正态；这是正态分布的重要封闭性。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">13｜切比雪夫不等式与极限定理综合</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>切比雪夫不等式方向写反；不知道什么时候用；把不等式当等式。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>切比雪夫不等式：P(|X−EX|≥ε)≤DX/ε²，等价地 P(|X−EX|&lt;ε)≥1−DX/ε²。用于估计概率上界/下界，或证明大数定律。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：X~E(1)，EX=DX=1，P(|X−1|≥2)≤1/4，故 P(0&lt;X&lt;3)≥3/4。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">14｜统计综合：抽样分布与参数估计</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把样本方差与总体方差混；t、χ²、F 自由度写错；参数估计不写估计量；最大似然忘记取对数。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>正态总体：X̄~N(μ,σ²/n)；(n−1)S²/σ²~χ²(n−1)；U=(X̄−μ)/(σ/√n)~N(0,1)（σ 已知）；T=(X̄−μ)/(S/√n)~t(n−1)（σ 未知）。矩估计与最大似然是两类常考点；估计量要写成样本的函数。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>例：X~N(μ,σ²)，σ² 已知，μ 的 1−α 置信区间为 X̄±u<sub>α/2</sub>·σ/√n；σ² 未知时用 t 分布。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">15｜典型例题：分布函数法与参数</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>把 Y=X² 的密度直接写成 f<sub>X</sub>(√y)；漏掉 y≤0 时为 0；求导系数错。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：X~N(0,1)，Y=X²。y≤0 时 F<sub>Y</sub>(y)=0；y>0 时 F<sub>Y</sub>(y)=P(−√y≤X≤√y)=2Φ(√y)−1。求导：f<sub>Y</sub>(y)=φ(√y)/√y=1/√(2πy)·e<sup>−y/2</sup>，即 χ²(1)。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>先写清楚 y 的范围，再写分布函数；最后分段写密度，别漏 y≤0 部分。</p>
+    </section>
+<section style="margin:10px 0;padding:12px 14px;background:#f8fafc;border-left:4px solid #c0392b;border-radius:6px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#1f2937;">16｜典型例题：最大似然估计</p>
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#c0392b;">易错：</strong>似然函数漏写；不取对数直接求导困难；忘记检查参数范围；估计量不写帽。</p>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.75;color:#374151;"><strong style="color:#0f766e;">辨析：</strong>例：X~E(λ)，样本 x<sub>1</sub>,…,x<sub>n</sub>。L(λ)=λ<sup>n</sup>e<sup>−λΣx<sub>i</sub></sup>，ln L=n ln λ−λΣx<sub>i</sub>；求导 n/λ−Σx<sub>i</sub>=0，得 λ̂=1/X̄。二阶导 −n/λ²&lt;0，确为最大值。</p><p style="margin:6px 0 0;font-size:13px;line-height:1.7;color:#6b7280;"><strong style="color:#b45309;">例／速记：</strong>最大似然估计具有不变性：若 θ̂ 是 θ 的 MLE，则 g(θ̂) 是 g(θ) 的 MLE（g 为函数）。</p>
+    </section><section style="margin:18px 0 6px;padding:12px 14px;background:#eef7f1;border-left:4px solid #0f766e;border-radius:6px;">
+      <p style="margin:0;font-size:14px;line-height:1.75;color:#14532d;"><strong>避坑口诀：</strong>加减替换先提公因式；1<sup>∞</sup> 先取对数；洛必达先验型；分段求导用定义；变限含 x 先换元；级数端点单独验；矩阵乘法不消去；特征向量不为零；互斥独立要分清；不相关不等于独立；样本方差除 n−1；拒绝原假设看 p 值。</p>
+    </section>
+</section>
+<script>
+async function copyArticle() {
+  var article = document.getElementById('article');
+  var btn = document.getElementById('copyBtn');
+  var html = article.outerHTML;
+  var text = article.innerText;
+  var ok = false;
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], {type: 'text/html'}),
+        'text/plain': new Blob([text], {type: 'text/plain'})
+      })]);
+      ok = true;
+    }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      var range = document.createRange();
+      range.selectNode(article);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      ok = document.execCommand('copy');
+      sel.removeAllRanges();
+    } catch (e) { ok = false; }
+  }
+  btn.textContent = ok ? '已复制，去公众号粘贴' : '复制失败，请全选后 Ctrl+C';
+  btn.classList.toggle('done', ok);
+  setTimeout(function () {
+    btn.textContent = '复制本篇到公众号';
+    btn.classList.remove('done');
+  }, 3500);
+}
+</script>
+</body>
+</html>
